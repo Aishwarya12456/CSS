@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox Layout Example</title>
+<style>
+  .container{
+    display: flex;
+    gap : 1rem;
+    background-color: rgb(255, 255, 255);
+    padding :2rem;
+  }
+.item{
+    align-items: center;
+  position: relative;
+  width: 200px;
+  height: 380px;;
+  border: 2px solid #022c43;
+  background-color: #f4fdff;
+  padding: 1rem;
+  font-family: Arial,sans-serif;
+  font-size: 1.2rem;
+  color: rgb(0, 0, 0);
+  border-radius: 6px;
+
+}
+ .item2{
+    align-items: center;
+  position: relative;
+  width: 200px;
+  height: 380px;;
+  border: 2px solid #022c43;
+  background-color: #f4fdff;
+  padding: 1rem;
+  font-family: Arial,sans-serif;
+  font-size: 1.2rem;
+  color: rgb(0, 0, 0);
+  border-radius: 6px;
+
+}
+ .item4{
+    align-items: center;
+  position: relative;
+  width: 200px;
+  height: 380px;;
+  border: 2px solid #022c43;
+  background-color: #f4fdff;
+  padding: 1rem;
+  font-family: Arial,sans-serif;
+  font-size: 1.2rem;
+  color: rgb(0, 0, 0);
+  border-radius: 6px;
+
+}
+/* Adding badge using ::after pseudo-element */
+.item::after{
+  content:"#Best Seller";
+  position:absolute;
+  top:0.25rem;
+  right: 0.25rem;
+  background:rgb(244, 255, 141);
+  color:rgb(0, 0, 0);
+  padding: 8px;
+  padding:8px;
+  font-size: 0.8rem;
+  border-radius: 4px;
+}
+ .item2:after{
+  content:"20% Off";
+  position:absolute;
+  top:0.25rem;
+  right: 0.25rem;
+  background:rgb(2, 91, 255);
+  color:white;
+  padding: 8px;
+  padding:0.25rem 0.5rem;
+  font-size: 0.8rem;
+  border-radius: 4px;
+}
+ .item4:after{
+  content:"10% Off";
+  position:absolute;
+  top:0.25rem;
+  right: 0.25rem;
+  background:rgb(255, 10, 10);
+  color:white;
+  padding: 8px;
+  padding:0.50rem 0.5rem;
+  font-size: 0.8rem;
+  border-radius: 4px;
+}
+ ul{
+    font-size: medium;
+    padding: 1rem;
+ }
+ button{
+    padding:10px;
+    background-color: rgb(217, 255, 146);
+border: 2px solid black;
+border-radius: 4px;
+font-weight: bold;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+</style>    
+  </head>
+  <body>
+    <!-- <h2>Flex layout with css :: after badge </h2> -->
+    <div class="container">
+      <div class="item"><br>
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQXetfKgZFjH3dOrAVnp8rJiG-QfeSqVT9PtIs4TfBxPPGj3BoKQmTsChMIVGfz5ntZcCNNAPaknJXYqde5xgXO-0y0pUZV92VTMcveqk4u " height="150px" width="150px">
+        <span>POCO C71</span>
+        <ul>
+            
+                <li>64GB Storage</li> 
+                <li> 4GB Ram</li>  
+                  <li>Desert Gold Smartphone</li> </li>
+        </ul>
+        <center><button type="submit" >Add To Cart</button></center>
+        </div> <div class="item2"><br>
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRZ1iV96yGFINhxHZmn0ISt3w17UQaZyIwiwf89ZOEmEpfIib4BgrIiH54CDqRWasCoxEgZ8I4kYZxl6cuFoNaXFWISPW8QeQD5Vy46eTWffGVcpRkr-J4EmA " height="150px" width="150px">
+        <span>Galaxy AO6</span>
+        <ul>
+            
+                <li>64GB Storage</li> 
+                <li> 4GB Ram</li>  
+                  <li>Desert Gold Smartphone</li> </li>
+        </ul>
+        <center><button type="submit" >Add To Cart</button></center>
+        </div> <div class="item4"><br>
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTxbo8UwS7uhQ0B-Yr1xsjUUAw_ULsuYu3qoxzmgoO7Y8A7Id8mK4twzsPnQ48SOQsTz5TpAKosVp869rZvqYqy8QhNU_80FDlrT-roVlTlsJNZK7JKbOJL" height="150px" width="150px">
+        <span>iPhone 16e</span>
+        <ul>
+            
+                <li>64GB Storage</li> 
+                <li> 4GB Ram</li>  
+                  <li>Desert Gold Smartphone</li> </li>
+        </ul>
+        <center><button type="submit" >Add To Cart</button></center>
+      </div> <div class="item"><br>
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRmX3yDteVxje33-J5HblUy57Wm-ZMb4uZdzmYysvVy7_bidc1ne2ShObNN37t5zvpKxIwMXnQETidNz1YuVmpcQLptFbGwntMsFAvBbB5nMygyaChjZ3j-ww" height="150px" width="150px">
+        <span>Oneplus Nord 5 </span>
+        <ul>
+            
+                <li>64GB Storage</li> 
+                <li> 4GB Ram</li>  
+                  <li>Desert Gold Smartphone</li> </li>
+        </ul>
+        <center><button type="submit" >Add To Cart</button></center>
+        </div> <div class="item4"><br>
+        <img src="https://m.media-amazon.com/images/I/41BLNFtOpdL.jpg" height="150px" width="150px">
+        <br><span>Poco M7</span>
+        <ul>
+            
+                <li>64GB Storage</li> 
+                <li> 4GB Ram</li>  
+                  <li>Desert Gold Smartphone</li> </li>
+        </ul>
+        <center><button type="submit" >Add To Cart</button></center>
+      </div>
+    
+    </div>
+    
+  </body>
+</html>

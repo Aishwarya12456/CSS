@@ -1,0 +1,49 @@
+ *{
+    padding: 0;
+    margin:0;
+    color: white;
+ }
+
+ #navbar{
+    height: 60px;
+    background-color: #100f0f;
+ }
+
+ button{
+    background-color: green;
+ }
+
+ #log{
+    color: rgb(242, 148, 72);
+ }
+a{
+    margin-right: 200px;
+    text-decoration: none;
+}
+.content{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    display: inline-block;   /* ✅ FIX */
+    margin: 20px;
+}
+/* #content{
+    height: 500px;
+} */
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#content{
+    flex: 1;
+}
+
+
+#footer{
+    background-color: #100f0f;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+}

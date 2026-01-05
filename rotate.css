@@ -1,0 +1,76 @@
+div{
+    height:50px;
+    width:50px;
+    background-color:green;
+    position: absolute;
+    top:100px;
+    left:100px;
+    /* animation-name: colorAnimate;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse; */
+
+    animation:colorAnimate 2s ease-in 0s infinite normal;
+    
+    /* transition-property:all;
+    transition-duration: 2s;
+    transition-timing-function: steps(5);
+    transition-delay: 1s; */
+    /* transform: rotate(180deg); */
+    /* rotate:z 90deg; */
+    /* transform: scale(1,2); */
+    /* transition: all 2s ease-in; */
+}
+/* @media(width:400px){
+    div{
+        background-color: rgb(141, 42, 240);
+    }
+}
+@media(min-width:700px){
+    div{
+        background-color: rgb(32, 59, 199);
+}
+}
+@media(min-width:200px)and(max-width:300px){
+    div{
+        background-color:blue;
+}
+} */
+/* 
+div:hover{
+    background-color:red;
+    color:white;
+    font-size: 20px;
+    /* transform: scale x(2); */
+    /* transform: rotate(180); */
+    /* transform: translate(100px); */
+    /* transform: skew(50deg);
+     */ 
+/* } */
+
+@keyframes colorAnimate{
+    0%{ 
+        left:0px;
+        background:green;
+    }
+    50%{
+        background-color: blue;
+    }
+    100% {
+        left:200px;
+        background-color:red;
+    }
+}
+
+/* @keyframes colorAnimate{
+    from{left:0px;}
+    to{left:200px;}
+}
+/* div:hover{ */
+
+/* } */
+/* div:active{
+    background-color: rgb(245, 220, 235);
+} */

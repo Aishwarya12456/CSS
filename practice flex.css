@@ -1,0 +1,41 @@
+div{
+    background-color: blanchedalmond;
+    display:flex;
+    justify-content: space-evenly;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+li{
+    list-style-type: none;
+    /* display: inline; */
+    background-color: aqua;
+}
+
+ul{
+    background-color: rgb(181, 62, 177);
+    display: flex;
+}
+.navbar{
+     background-color: blanchedalmond;
+     display:flex;
+    justify-content: space-evenly;
+}
+
+.outer{
+    height:400px;
+    width:400px;
+    background-color: darkmagenta;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner{
+    height:200px;
+    width:200px;
+    background-color: rgb(104, 235, 124);
+}

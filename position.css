@@ -1,0 +1,61 @@
+div{
+    height:100px;
+    width:100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+body{
+    background-image: url("light.jpg");
+    background-size: cover;
+}
+
+#box1{
+    background-image: url("light.jpg");
+    background-size: cover;
+} 
+#box2{
+    background-image: url("light.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+} 
+#box3{
+    background-image: url("light.jpg");
+    background-size: auto;
+} 
+/* 
+#box1{
+    position:static;
+    right:25px;
+    z-index:10;
+    
+}
+
+#box2{
+    position:relative;
+    top:10px;
+    left:25px;
+    z-index:1;
+}
+
+#box3{
+    position:absolute;
+    top:10px;
+    left:20px;
+    z-index: 1;
+    
+}
+#box4{
+    position:fixed;
+    right:10px;
+    bottom: 0;
+    width:100%;
+    
+}
+
+#box5{
+    position:sticky;
+    top:500px;
+    
+    
+} */

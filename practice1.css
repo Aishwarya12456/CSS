@@ -1,0 +1,41 @@
+.container{
+    border: none;
+    justify-content: space-evenly;
+   
+}
+
+div{
+    display: flex;
+    border: 2px solid black;
+    height: 400px;
+    gap:100px
+}
+.box1{
+    width:200px;
+    background-color: antiquewhite;
+  
+    background-size: cover;
+
+    border: none;
+   
+}
+.box-img{
+    height:100px
+}
+
+
+.box2{
+    width:200px;
+    background-color: antiquewhite;
+    border: none;
+}
+.box3{
+    width:200px;
+    background-color: antiquewhite;
+    border: none;
+}
+.box4{
+    width:200px;
+    background-color: antiquewhite;
+    border: none;
+}
